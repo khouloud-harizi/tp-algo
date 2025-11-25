@@ -1,7 +1,0 @@
-# Streamlit pour l'interface web
-streamlit==1.29.0
-
-# Librairies pour les algorithmes et structures de données
-networkx==3.2
-numpy==1.26.0
-pandas==2.2.0
